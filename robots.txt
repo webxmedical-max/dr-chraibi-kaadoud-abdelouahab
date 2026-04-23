@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Sitemap: https://dr-chraibi-kaadoud-abdelouahab.webxmed.ma/sitemap.xml
